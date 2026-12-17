@@ -7,7 +7,7 @@
 
 
 # Summary
-Product-minded engineer and team lead with 15+ years building software for startups and scale-ups, remote since 2018. Grew two teams from scratch, built a chat platform serving 130K+ concurrent users at Letgo, co-founded a startup, and led an international team at Coralogix. Currently building open-source tools spec-first with AI coding agents. Open to remote senior software engineer or team lead roles from January 2027.
+Product-minded engineer and team lead with 15+ years building software for startups and scale-ups, remote since 2018. Grew two teams from scratch, built a chat platform serving 130K+ concurrent users at Letgo, co-founded a startup, and led an international team at Coralogix. Currently building an open-source software factory for AI coding agents. Open to remote senior software engineer or team lead roles from January 2027.
 
 # Skills
 **Languages:** Rust, Scala, TypeScript
@@ -18,7 +18,7 @@ Product-minded engineer and team lead with 15+ years building software for start
 
 **Data:** MySQL, PostgreSQL, Elasticsearch, DynamoDB
 
-**AI-assisted development:** Claude Code, Codex, spec-driven development
+**AI-assisted development:** Claude Code, Codex, spec-driven development, agent orchestration
 
 **Frontend (working knowledge):** Angular, React
 
@@ -33,7 +33,7 @@ Career break
 
 - Built [Yarrtube](https://github.com/sergigp/yarrtube), an open-source self-hosted YouTube synchronizer (Rust, React, TypeScript), spec-first with Claude Code and OpenSpec. 200+ GitHub stars.
 
-- Currently building [Superthree](https://github.com/sergigp/superthree), a self-hosted TV channel for kids where parents schedule what plays (TypeScript).
+- Building [Factory](https://github.com/sergigp/factory), an open-source software factory that takes tasks from plan to merged pull request with Claude Code agents. A Rust server enforces the quality gates, so agents do the work but cannot skip a step.
 
 
 
